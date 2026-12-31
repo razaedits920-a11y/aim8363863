@@ -1,0 +1,6 @@
+{
+  "name": "Our Forever Story",
+  "description": "You, Me & A Lifetime Together — a romantic five-page keepsake app featuring a love timeline, photo and video gallery, love letters, promises, and a floating music player.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
